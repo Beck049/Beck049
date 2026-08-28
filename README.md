@@ -16,24 +16,24 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=beck049&theme=gotham" alt="beck049" /></p>
 
-||Repository|Description|
-|---|---|---|
-|個人網站|PersonalWebsite|個人網站|
-|專題|LinearCDSfold|circular RNA 版本|
-|專案|Medical_SPII_Recognition|AI專案|
-|專案|food-locker-frontend|AWS|
-|WriteUp|pwnable|pwnable.tw writeups|
-|Game|bang|Terminal 桌遊|
-|Tool|pchome_buyer|pchome 下單機器人|
-|Tool|posting_bot|發文機器人|
-|Tool|PKMS|待改|
-|Tool|DSA||
-|Tool|data-structure-algorithm||
-|School|Visualization_Final|NTNU 視覺化|
-|School|Solar_system_Graphic_Final|NTNU 圖學|
-|School|database-php-|NTNU 資料庫設計 -- 柯佳伶|
-|School|R_basics||
-|School|ntnu_csie|NTNU 程式設計一二 -- 紀博文|
+||Repository|lang|Description|
+|---|---|---|---|
+|個人網站|PersonalWebsite|Vue|個人網站|
+|專題|LinearCDSfold|Cpp|circular RNA 版本|
+|專案|Medical_SPII_Recognition|python|AI專案|
+|專案|food-locker-frontend|Vue|AWS|
+|WriteUp|pwnable|shell|pwnable.tw writeups|
+|Game|bang|C|Terminal 桌遊|
+|Tool|pchome_buyer|python|pchome 下單機器人|
+|Tool|posting_bot|python|發文機器人|
+|Tool|PKMS||待改|
+|Tool|DSA|Cpp||
+|Tool|data-structure-algorithm|Cpp||
+|School|Visualization_Final|js|NTNU 視覺化|
+|School|Solar_system_Graphic_Final|js|NTNU 圖學|
+|School|database-php-|php|NTNU 資料庫設計 -- 柯佳伶|
+|School|R_basics|R||
+|School|ntnu_csie|C|NTNU 程式設計一二 -- 紀博文|
 
 <!--
 **Beck049/Beck049** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
