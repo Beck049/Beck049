@@ -29,6 +29,7 @@
 |Tool|PKMS||待改|
 |Tool|DSA|Cpp||
 |Tool|data-structure-algorithm|Cpp||
+|School|Parallel_Programming_NTHU|mpi, cpp|NTHU 平行程式 -- 周志遠|
 |School|Visualization_Final|js|NTNU 視覺化|
 |School|Solar_system_Graphic_Final|js|NTNU 圖學|
 |School|database-php-|php|NTNU 資料庫設計 -- 柯佳伶|
