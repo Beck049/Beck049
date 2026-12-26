@@ -19,7 +19,11 @@
 ||Repository|lang|Description|
 |---|---|---|---|
 |個人網站|PersonalWebsite|Vue|個人網站|
-|專題|LinearCDSfold|Cpp|circular RNA 版本|
+|Service|CDSfolding_Frontend|Vue|mRNA 設計服務|
+|Service|OmniKit|Vue|瀏覽器端工具箱|
+|Service|QuizVault|Vue|考題詳解搜集|
+|Service|CDSfolding_Backend|Go|mRNA 設計後端|
+|碩論|LinearCDSfold|Cpp|circular RNA 版本|
 |專案|Medical_SPII_Recognition|python|AI專案|
 |專案|food-locker-frontend|Vue|AWS|
 |WriteUp|pwnable|shell|pwnable.tw writeups|
